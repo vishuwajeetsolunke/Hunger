@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/frontend/">
+    <Project Path="hunger.client/hunger.client.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="Hunger.Application/Hunger.Application.csproj" />
+  <Project Path="Hunger.Domain/Hunger.Domain.csproj" />
+  <Project Path="Hunger.Infrastructure/Hunger.Infrastructure.csproj" />
+  <Project Path="Hunger.Query/Hunger.Query.csproj" />
+  <Project Path="Hunger.Server/Hunger.API.csproj" />
+</Solution>

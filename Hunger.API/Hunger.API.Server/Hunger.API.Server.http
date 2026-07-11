@@ -1,0 +1,6 @@
+@Hunger.API.Server_HostAddress = http://localhost:5013
+
+GET {{Hunger.API.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
